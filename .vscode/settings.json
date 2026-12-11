@@ -1,0 +1,6 @@
+{
+    // OCP CAD Viewer: activate venvs at shell startup, not by typing a command into
+    // new terminals (that can abort the viewer's backend)
+    "python-envs.terminal.autoActivationType": "shellStartup",
+    "python.defaultInterpreterPath": "${workspaceFolder}/housings/.venv/bin/python"
+}
