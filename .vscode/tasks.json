@@ -5,7 +5,7 @@
             "label": "Show in OCP viewer",
             "detail": "Send the open .step/.stp/.stl file to the OCP CAD Viewer panel",
             "type": "process",
-            "command": "${workspaceFolder}/housings/.venv/bin/python",
+            "command": "${workspaceFolder}/.venv/bin/python",
             "args": ["${workspaceFolder}/housings/view.py", "${file}"],
             "presentation": { "reveal": "silent", "panel": "shared", "clear": true },
             "problemMatcher": []

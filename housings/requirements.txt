@@ -1,6 +1,0 @@
-# Housing environment (Python 3.12). Tested together 2026-12-03:
-# build123d 0.13.0, ocp_vscode 4.3.0, numpy 2.5.5, pillow 13.0.0 (cadquery-ocp-novtk 8.0.1.1, lib3mf 2.5.0 come with build123d).
-build123d==0.13.0
-ocp_vscode==4.3.0
-numpy
-pillow          # render.py (offline review images)

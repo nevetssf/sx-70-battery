@@ -9,7 +9,7 @@ The original download (STLs, images, README) is kept outside the repo, in
 
 ## Files
 
-Converted from the STLs with `housings/stl_to_step.py`. All four are valid solids and
+Converted from the STLs with the fdm-design skill's `scripts/stl_to_step.py` (in `~/.claude/skills`). All four are valid solids and
 pass OCCT's boolean pre-check.
 
 | File | Part | Faces | Size (mm) |

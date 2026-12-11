@@ -1,8 +1,17 @@
-# SX-70 External Power Pack
+# SX-70 Power
 
-A rechargeable, camera-mounted power supply for the folding Polaroid SX-70, replacing the PolaPulse cell in the film pack. Aimed at battery-less film (i-Type), dead packs, and bench work.
+Rechargeable power for the folding Polaroid SX-70, replacing the PolaPulse cell in the film pack. Aimed at battery-less film (i-Type), dead packs, and bench work.
 
-**Status: design v0.4, not yet built.** Nothing has been measured on a camera yet. See [Where things stand](#where-things-stand).
+This repo tracks **two designs** in parallel:
+
+| Design | What it is | Status | Docs |
+|---|---|---|---|
+| **External pack** | A camera-mounted pack that attaches to the camera's bottom and feeds it through pogo pins | Design v0.4, not yet built | This README, [design.md](docs/design.md) |
+| **Replacement bottom shell** | A deeper printed shell that replaces the camera's bottom and holds the battery inside | Reference only: pokulan's open design imported as STEP | [bottom-shell/](bottom-shell/README.md) |
+
+The electronics are meant to be shared between the two; the packaging is what differs. Everything below this point is the external pack unless it says otherwise.
+
+**Status (external pack): design v0.4, not yet built.** Nothing has been measured on a camera yet. See [Where things stand](#where-things-stand).
 
 ## Where things stand
 
@@ -66,11 +75,15 @@ C1 and R1 (0.22–0.47 Ω) appear in both. C1 is 1000 µF low-ESR in Option A an
 ## Repository layout
 
 ```
-docs/design.md        Full design notes, calculations, rationale
+docs/design.md        External pack: full design notes, calculations, rationale
+bottom-shell/        Replacement bottom shell: README (starting point, open questions),
+                      gemini-proposal.md (MCU/firmware proposal and its review, not adopted)
 docs/testing.md       Bench procedure and the measurements that settle open questions
 docs/flex-order.md    Replacement body/lens flex: routes and PCBWay order prep
 docs/pcb.md           Carrier PCB: constraints, outline, placement, nets, fab spec
-hardware/enclosure/   Parametric OpenSCAD enclosure
+hardware/enclosure/   External pack: parametric OpenSCAD enclosure
+housings/             build123d workspace: view.py, render.py
+housings/reference/   Imported reference models (pokulan's bottom shell as STEP, CC BY-SA)
 hardware/bom/         Bills of materials, plus per-part reference material in <ref>-<part>/
 hardware/flex-lens/   Lens/shutter flex reverse-engineering: scan spec, KiCad setup, fab drawing
 scripts/build_stl.py  Render every STL variant
@@ -113,3 +126,5 @@ The lid closes on **four M2.5 brass heat-set inserts** with countersunk machine 
 ## License
 
 MIT (see `LICENSE`). Consider CERN-OHL-S or -P instead if the hardware matters more than the scripts.
+
+Exception: `housings/reference/pokulan-bat-case/` is pokulan's work under **CC BY-SA** (see its `LICENSE.txt`), and so is anything derived from it, including a bottom shell built on it.

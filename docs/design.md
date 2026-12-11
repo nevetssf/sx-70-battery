@@ -568,6 +568,7 @@ Mirrors *Open questions* in the [README](../README.md). Ordered by what blocks w
 
 **Unreleased**
 
+- **Second design tracked alongside this one**: a replacement bottom shell that holds the battery inside the camera, starting from pokulan's open design. It has its own directory, [bottom-shell/](../bottom-shell/README.md). The electronics are meant to be shared between the two designs; only the packaging differs.
 - **U3 is now the TPS630702 buck-boost** on the carrier PCB, replacing the Pololu D30V33MALCMA (kept as U3-alt). Holds 6 V across the whole 2S range, ~$0.90 against ~$35, and shrank Option B from 92 × 58 to **86 × 50 mm**.
 - **C1 split into C1a/C1b, 2 × 220 µF** (440 µF): the TPS630702 allows at most 470 µF on VOUT. Option A keeps 1000 µF.
 - **F1 (1812L075 PPTC) added** after R1, as the backstop for force-charging a film-pack battery.
