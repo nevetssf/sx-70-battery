@@ -22,6 +22,17 @@ an existing open design, imported as STEP.
 
 The STEP models stay in the build123d workspace, under
 [housings/reference/pokulan-bat-case/](../housings/reference/pokulan-bat-case/).
+Parts rebuilt as editable parametric models are in
+[housings/bottom-shell/](../housings/bottom-shell/):
+
+| File | What |
+|---|---|
+| `kit_door.py` | pokulan's battery door from the older kit, rebuilt in build123d with named dimensions. Matches the converted STEP face for face |
+| `check.py` | Confirms the rebuild still matches the reference, then runs the fdm-design printability checks |
+| `export.py` | Writes `out/kit_door.step` (exact solid, for CAD) and `out/kit_door.stl`, in print orientation |
+
+Edit a dimension in `kit_door.py` and rerun `export.py`. Once you change the design on
+purpose, `check.py`'s comparison with the reference will fail, as it should: drop it then.
 
 ## Starting point: pokulan's extended bottom shell
 

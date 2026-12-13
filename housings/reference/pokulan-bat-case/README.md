@@ -27,6 +27,9 @@ They work well as a base for booleans: cut new openings, add bosses, extend by
 splitting and adding material. They don't have feature history, so changing an
 existing hole's diameter or a fillet radius means cutting it out and remodelling it.
 
+For a part you'll keep changing, rebuild it as a parametric model and check the rebuild
+against the STEP here. The door is done: `housings/bottom-shell/kit_door.py`.
+
 ## Left out
 
 - `SX70_bat_case_attiny_v4`, `SX70_bat_case_simple_v4`, `SX70_pola_bat_kit_v3`: older
